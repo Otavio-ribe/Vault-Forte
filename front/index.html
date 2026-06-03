@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>VaultSafe</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="logo-area">
+
+  <img src="logo.png" alt="VaultSafe Logo" class="logo">
+
+  
+
+</div>
+
+    <form id="formItem">
+
+      <label>Nome do Item</label>
+      <input type="text" id="nome_item" required>
+
+      <label>Categoria</label>
+      <input type="text" id="categoria" required>
+
+      <label>Descrição</label>
+      <textarea id="descricao" required></textarea>
+
+      <label>valor R$:</label>
+      <input type="number" id="valor" step="0.01" required>
+
+      <label>imagem</label>
+      <input type="text" id="imagem" placeholder="Cole o Link da imagem" required>
+
+      <button type="submit">
+        Registrar no Vault
+      </button>
+
+    </form>
+
+    <p id="mensagem"></p>
+
+    <h2>Itens Registrados</h2>
+
+    <div id="listaItens"></div>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
